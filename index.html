@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dior Book Tote - Brand Moodboard</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', 'Arial', sans-serif;
+            background: linear-gradient(135deg, #f5f5f0 0%, #e8e4dd 100%);
+            color: #2c2c2c;
+            line-height: 1.6;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #2c2c2c 0%, #4a4a4a 100%);
+            color: #fff;
+            padding: 3rem 2rem;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+
+        .header h1 {
+            font-size: 3rem;
+            font-weight: 300;
+            letter-spacing: 0.3rem;
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+        }
+
+        .header .subtitle {
+            font-size: 1.2rem;
+            font-weight: 300;
+            letter-spacing: 0.15rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .section {
+            background: white;
+            margin: 2rem 0;
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+
+        .section-title {
+            font-size: 2rem;
+            font-weight: 300;
+            letter-spacing: 0.1rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1rem;
+            border-bottom: 2px solid #d4af37;
+            color: #2c2c2c;
+        }
+
+        /* Product Overview Grid */
+        .overview-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .overview-card {
+            background: linear-gradient(135deg, #fafafa 0%, #f5f5f5 100%);
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .overview-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+        }
+
+        .overview-heading {
+            font-size: 1.3rem;
+            font-weight: 400;
+            color: #d4af37;
+            margin-bottom: 1rem;
+            letter-spacing: 0.05rem;
+        }
+
+        .overview-card p {
+            color: #555;
+            line-height: 1.8;
+            margin-bottom: 0.75rem;
+        }
+
+        .feature-list {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .feature-list li {
+            color: #555;
+            line-height: 1.8;
+            margin-bottom: 0.75rem;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        .feature-list li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #d4af37;
+            font-weight: bold;
+        }
+
+        /* Complete Moodboard Grid */
+        .complete-moodboard-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .moodboard-tile {
+            position: relative;
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .moodboard-tile:hover {
+            transform: scale(1.02);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        .moodboard-tile img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Color Palette */
+        .color-palette {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .color-swatch {
+            text-align: center;
+        }
+
+        .color-box {
+            width: 100%;
+            height: 120px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            margin-bottom: 0.5rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .color-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+        }
+
+        .color-label {
+            font-size: 0.75rem;
+            font-weight: 500;
+            color: #666;
+            letter-spacing: 0.05rem;
+        }
+
+        .color-name {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #2c2c2c;
+            margin-top: 0.25rem;
+        }
+
+        /* Statistics */
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .stat-card {
+            background: linear-gradient(135deg, #f8f8f8 0%, #e8e8e8 100%);
+            padding: 2rem;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 300;
+            color: #d4af37;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 1rem;
+            color: #666;
+            letter-spacing: 0.05rem;
+        }
+
+        /* Categorized Gallery */
+        .category {
+            margin: 3rem 0;
+        }
+
+        .category-title {
+            font-size: 1.5rem;
+            font-weight: 400;
+            letter-spacing: 0.08rem;
+            margin-bottom: 1.5rem;
+            color: #4a4a4a;
+            border-left: 4px solid #d4af37;
+            padding-left: 1rem;
+        }
+
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 1.5rem 0;
+        }
+
+        .image-card {
+            position: relative;
+            overflow: hidden;
+            border-radius: 12px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            background: #f8f8f8;
+        }
+
+        .image-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 28px rgba(0,0,0,0.2);
+        }
+
+        .image-card img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.3s ease;
+        }
+
+        .image-card:hover img {
+            transform: scale(1.05);
+        }
+
+        .image-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+            color: white;
+            padding: 1.5rem 1rem 1rem;
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+        }
+
+        .image-card:hover .image-overlay {
+            transform: translateY(0);
+        }
+
+        .image-title {
+            font-size: 0.9rem;
+            font-weight: 500;
+            letter-spacing: 0.05rem;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 3rem 2rem;
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2rem;
+            }
+
+            .image-grid, .complete-moodboard-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .color-palette {
+                grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+            }
+
+            .overview-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>DIOR BOOK TOTE</h1>
+        <p class="subtitle">Brand Moodboard & Visual Identity Analysis</p>
+    </div>
+
+    <div class="container">
+        <!-- Statistics Section -->
+        <div class="section">
+            <h2 class="section-title">Moodboard Overview</h2>
+            <div class="stats">
+                <div class="stat-card">
+                    <div class="stat-number">10</div>
+                    <div class="stat-label">CURATED IMAGES</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">5</div>
+                    <div class="stat-label">CATEGORIES</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">8</div>
+                    <div class="stat-label">SIGNATURE COLORS</div>
+                </div>
+            </div>
+        </div>
+
+        
+        <!-- Product Overview Section -->
+        <div class="section">
+            <h2 class="section-title">Product Overview</h2>
+            <div class="overview-grid">
+                <div class="overview-card">
+                    <h3 class="overview-heading">Brand Essence</h3>
+                    <p>The Dior Book Tote embodies timeless Parisian luxury combined with modern practicality. This iconic piece represents the perfect fusion of heritage craftsmanship and contemporary lifestyle, making it a statement accessory for the sophisticated woman.</p>
+                </div>
+
+                <div class="overview-card">
+                    <h3 class="overview-heading">Product Features</h3>
+                    <ul class="feature-list">
+                        <li><strong>Signature Toile de Jouy Pattern:</strong> Hand-embroidered motifs showcasing Dior's artistic heritage</li>
+                        <li><strong>Spacious Design:</strong> Generous capacity perfect for daily essentials or weekend getaways</li>
+                        <li><strong>Premium Materials:</strong> Crafted from durable canvas with leather handles</li>
+                        <li><strong>Versatile Style:</strong> Effortlessly transitions from professional to leisure settings</li>
+                        <li><strong>Iconic Branding:</strong> Bold "CHRISTIAN DIOR" lettering in signature band</li>
+                    </ul>
+                </div>
+
+                <div class="overview-card">
+                    <h3 class="overview-heading">Target Audience</h3>
+                    <p><strong>Primary:</strong> Fashion-forward professionals aged 25-45 who appreciate luxury heritage brands and seek versatile, statement accessories.</p>
+                    <p><strong>Lifestyle:</strong> Urban dwellers with sophisticated taste, frequent travelers, art and culture enthusiasts who value craftsmanship and timeless design over fleeting trends.</p>
+                </div>
+
+                <div class="overview-card">
+                    <h3 class="overview-heading">Visual Identity</h3>
+                    <p><strong>Aesthetic:</strong> Effortless Parisian elegance with neutral earth tones and soft beiges creating an understated luxury appeal.</p>
+                    <p><strong>Mood:</strong> Refined, aspirational, yet approachable. The warm color palette evokes comfort and sophistication without ostentation.</p>
+                    <p><strong>Photography Style:</strong> Natural light settings in architectural and garden locations, emphasizing lifestyle integration over product-only shots.</p>
+                </div>
+
+                <div class="overview-card">
+                    <h3 class="overview-heading">Competitive Advantages</h3>
+                    <ul class="feature-list">
+                        <li><strong>Heritage Legacy:</strong> 75+ years of haute couture excellence</li>
+                        <li><strong>Artistic Craftsmanship:</strong> Hand-embroidered patterns unique to each bag</li>
+                        <li><strong>Timeless Investment:</strong> Classic design that transcends seasonal trends</li>
+                        <li><strong>Brand Recognition:</strong> Instantly identifiable luxury status symbol</li>
+                    </ul>
+                </div>
+
+                <div class="overview-card">
+                    <h3 class="overview-heading">Market Positioning</h3>
+                    <p><strong>Segment:</strong> Accessible luxury - positioned as an attainable entry point to the Christian Dior universe while maintaining prestige.</p>
+                    <p><strong>Strategy:</strong> Combines heritage craftsmanship with practical functionality, appealing to both long-time luxury consumers and aspirational buyers seeking their first designer statement piece.</p>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Dior Signature Color Palette -->
+        <div class="section">
+            <h2 class="section-title">Christian Dior Signature Color Palette</h2>
+            <div class="color-palette">
+
+                <div class="color-swatch">
+                    <div class="color-box" style="background-color: #D4B5A0;"></div>
+                    <div class="color-name">Dior Beige</div>
+                    <div class="color-label">#D4B5A0</div>
+                </div>
+
+                <div class="color-swatch">
+                    <div class="color-box" style="background-color: #E8CCC4;"></div>
+                    <div class="color-name">Rose Poudré</div>
+                    <div class="color-label">#E8CCC4</div>
+                </div>
+
+                <div class="color-swatch">
+                    <div class="color-box" style="background-color: #8B7E74;"></div>
+                    <div class="color-name">Taupe Grey</div>
+                    <div class="color-label">#8B7E74</div>
+                </div>
+
+                <div class="color-swatch">
+                    <div class="color-box" style="background-color: #D4AF37;"></div>
+                    <div class="color-name">Champagne Gold</div>
+                    <div class="color-label">#D4AF37</div>
+                </div>
+
+                <div class="color-swatch">
+                    <div class="color-box" style="background-color: #F5E6E8;"></div>
+                    <div class="color-name">Soft Pink</div>
+                    <div class="color-label">#F5E6E8</div>
+                </div>
+
+                <div class="color-swatch">
+                    <div class="color-box" style="background-color: #C9B8A8;"></div>
+                    <div class="color-name">Stone Beige</div>
+                    <div class="color-label">#C9B8A8</div>
+                </div>
+
+                <div class="color-swatch">
+                    <div class="color-box" style="background-color: #9B8F85;"></div>
+                    <div class="color-name">Warm Grey</div>
+                    <div class="color-label">#9B8F85</div>
+                </div>
+
+                <div class="color-swatch">
+                    <div class="color-box" style="background-color: #FFFFF0;"></div>
+                    <div class="color-name">Ivory</div>
+                    <div class="color-label">#FFFFF0</div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Extracted Color Palette -->
+        <div class="section">
+            <h2 class="section-title">Extracted Visual Palette</h2>
+            <p style="color: #666; margin-bottom: 1.5rem;">Colors extracted from the moodboard images using AI analysis</p>
+            <div class="color-palette">
+
+                <div class="color-swatch">
+                    <div class="color-box" style="background-color: #806060;"></div>
+                    <div class="color-name">Color 1</div>
+                    <div class="color-label">#806060</div>
+                </div>
+
+                <div class="color-swatch">
+                    <div class="color-box" style="background-color: #a08080;"></div>
+                    <div class="color-name">Color 2</div>
+                    <div class="color-label">#a08080</div>
+                </div>
+
+                <div class="color-swatch">
+                    <div class="color-box" style="background-color: #604040;"></div>
+                    <div class="color-name">Color 3</div>
+                    <div class="color-label">#604040</div>
+                </div>
+
+                <div class="color-swatch">
+                    <div class="color-box" style="background-color: #402020;"></div>
+                    <div class="color-name">Color 4</div>
+                    <div class="color-label">#402020</div>
+                </div>
+
+                <div class="color-swatch">
+                    <div class="color-box" style="background-color: #604020;"></div>
+                    <div class="color-name">Color 5</div>
+                    <div class="color-label">#604020</div>
+                </div>
+
+                <div class="color-swatch">
+                    <div class="color-box" style="background-color: #806040;"></div>
+                    <div class="color-name">Color 6</div>
+                    <div class="color-label">#806040</div>
+                </div>
+
+                <div class="color-swatch">
+                    <div class="color-box" style="background-color: #a08060;"></div>
+                    <div class="color-name">Color 7</div>
+                    <div class="color-label">#a08060</div>
+                </div>
+
+                <div class="color-swatch">
+                    <div class="color-box" style="background-color: #000000;"></div>
+                    <div class="color-name">Color 8</div>
+                    <div class="color-label">#000000</div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Complete Moodboard Section -->
+        <div class="section">
+            <h2 class="section-title">Complete Moodboard</h2>
+            <p style="color: #666; margin-bottom: 2rem;">All visual assets displayed together for comprehensive brand perspective</p>
+            <div class="complete-moodboard-grid">
+
+                <div class="moodboard-tile">
+                    <img src="images/02_garden_lifestyle.jpg" alt="02 Garden Lifestyle" loading="lazy">
+                </div>
+
+                <div class="moodboard-tile">
+                    <img src="images/03_cafe_lifestyle.jpg" alt="03 Cafe Lifestyle" loading="lazy">
+                </div>
+
+                <div class="moodboard-tile">
+                    <img src="images/05_outdoor_cafe.jpg" alt="05 Outdoor Cafe" loading="lazy">
+                </div>
+
+                <div class="moodboard-tile">
+                    <img src="images/06_dynamic_action.jpg" alt="06 Dynamic Action" loading="lazy">
+                </div>
+
+                <div class="moodboard-tile">
+                    <img src="images/10_moody_atmospheric.jpg" alt="10 Moody Atmospheric" loading="lazy">
+                </div>
+
+                <div class="moodboard-tile">
+                    <img src="images/11.png" alt="11" loading="lazy">
+                </div>
+
+                <div class="moodboard-tile">
+                    <img src="images/12.png" alt="12" loading="lazy">
+                </div>
+
+                <div class="moodboard-tile">
+                    <img src="images/13.png" alt="13" loading="lazy">
+                </div>
+
+                <div class="moodboard-tile">
+                    <img src="images/14.png" alt="14" loading="lazy">
+                </div>
+
+                <div class="moodboard-tile">
+                    <img src="images/15.jpeg" alt="15" loading="lazy">
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Categorized Images -->
+        <div class="section">
+            <h2 class="section-title">Visual Categories</h2>
+            <p style="color: #666; margin-bottom: 2rem;">Images organized by photography theme and technique</p>
+
+            <div class="category">
+                <h3 class="category-title">Lifestyle - Urban</h3>
+                <div class="image-grid">
+
+                    <div class="image-card">
+                        <img src="images/11.png" alt="11" loading="lazy">
+                        <div class="image-overlay">
+                            <div class="image-title">11</div>
+                        </div>
+                    </div>
+
+                    <div class="image-card">
+                        <img src="images/12.png" alt="12" loading="lazy">
+                        <div class="image-overlay">
+                            <div class="image-title">12</div>
+                        </div>
+                    </div>
+
+                    <div class="image-card">
+                        <img src="images/13.png" alt="13" loading="lazy">
+                        <div class="image-overlay">
+                            <div class="image-title">13</div>
+                        </div>
+                    </div>
+
+                    <div class="image-card">
+                        <img src="images/14.png" alt="14" loading="lazy">
+                        <div class="image-overlay">
+                            <div class="image-title">14</div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="category">
+                <h3 class="category-title">Lifestyle - Garden</h3>
+                <div class="image-grid">
+
+                    <div class="image-card">
+                        <img src="images/02_garden_lifestyle.jpg" alt="02 Garden Lifestyle" loading="lazy">
+                        <div class="image-overlay">
+                            <div class="image-title">02 Garden Lifestyle</div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="category">
+                <h3 class="category-title">Lifestyle - Cafe</h3>
+                <div class="image-grid">
+
+                    <div class="image-card">
+                        <img src="images/03_cafe_lifestyle.jpg" alt="03 Cafe Lifestyle" loading="lazy">
+                        <div class="image-overlay">
+                            <div class="image-title">03 Cafe Lifestyle</div>
+                        </div>
+                    </div>
+
+                    <div class="image-card">
+                        <img src="images/05_outdoor_cafe.jpg" alt="05 Outdoor Cafe" loading="lazy">
+                        <div class="image-overlay">
+                            <div class="image-title">05 Outdoor Cafe</div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="category">
+                <h3 class="category-title">Close-Up & Detail</h3>
+                <div class="image-grid">
+
+                    <div class="image-card">
+                        <img src="images/06_dynamic_action.jpg" alt="06 Dynamic Action" loading="lazy">
+                        <div class="image-overlay">
+                            <div class="image-title">06 Dynamic Action</div>
+                        </div>
+                    </div>
+
+                    <div class="image-card">
+                        <img src="images/15.jpeg" alt="15" loading="lazy">
+                        <div class="image-overlay">
+                            <div class="image-title">15</div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="category">
+                <h3 class="category-title">Evening & Moody</h3>
+                <div class="image-grid">
+
+                    <div class="image-card">
+                        <img src="images/10_moody_atmospheric.jpg" alt="10 Moody Atmospheric" loading="lazy">
+                        <div class="image-overlay">
+                            <div class="image-title">10 Moody Atmospheric</div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>Dior Book Tote Brand Moodboard • Generated 10 Visual Assets</p>
+        <p style="margin-top: 0.5rem; opacity: 0.7;">All images and brand elements © Christian Dior</p>
+        <p style="margin-top: 1rem; font-size: 0.8rem;">Powered by Altoris Solutions</p>
+    </div>
+</body>
+</html>
